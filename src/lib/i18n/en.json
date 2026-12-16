@@ -1,0 +1,924 @@
+{
+	"brand": {
+		"name": "Dapur Laguna"
+	},
+	"meta": {
+		"description": "Dapur Laguna, a coastal peranakan restaurant in Tanjung Mas, Semarang. Bamboo shoot spring rolls, village fried rice, black pepper crab and young coconut ice. Book a table on the website."
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Bahasa Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"dashboard": "Home",
+		"reservasi": "Reservations",
+		"pesanan": "Orders & Kitchen",
+		"meja": "Floor Plan",
+		"menu": "Menu",
+		"stok": "Kitchen Stock",
+		"laporan": "Reports"
+	},
+	"navbar": {
+		"open": "{taken} of {total} tables taken",
+		"profile": "Ibu Lanny, owner",
+		"logout": "Log out"
+	},
+	"sidebar": {
+		"website": "View website"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"export": "Export",
+		"all": "All",
+		"reset": "Reset"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this entry?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"created": "New entry added.",
+		"updated": "Changes saved.",
+		"deleted": "Entry deleted.",
+		"exportStarted": "Export is being prepared (demo)."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email.",
+		"phone": "Enter a valid phone number.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number above zero.",
+		"integer": "Enter a whole number, 0 or more."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"name": "Name",
+		"phone": "Phone number",
+		"notes": "Notes"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "Nothing matches yet.",
+		"showing": "{from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"status": {
+		"pending": "Pending",
+		"confirmed": "Confirmed",
+		"seated": "Seated",
+		"cancelled": "Cancelled",
+		"noshow": "No-show",
+		"new": "New",
+		"cooking": "Cooking",
+		"ready": "Ready",
+		"paid": "Paid",
+		"unpaid": "Unpaid",
+		"free": "Free",
+		"occupied": "Occupied",
+		"reserved": "Reserved",
+		"ok": "OK",
+		"low": "Running low",
+		"out": "Out",
+		"available": "Available",
+		"soldout": "Sold out"
+	},
+	"pay": {
+		"qris": "QRIS",
+		"cash": "Cash",
+		"card": "Card",
+		"ewallet": "E-wallet"
+	},
+	"cat": {
+		"pembuka": "Starters",
+		"nasi": "Rice & Noodles",
+		"laut": "Seafood",
+		"minuman": "Drinks",
+		"penutup": "Desserts"
+	},
+	"zone": {
+		"teras": "Sea Terrace",
+		"dalam": "Indoor",
+		"keluarga": "Family Hall"
+	},
+	"weekday": {
+		"mon": "Mon",
+		"tue": "Tue",
+		"wed": "Wed",
+		"thu": "Thu",
+		"fri": "Fri",
+		"sat": "Sat",
+		"sun": "Sun"
+	},
+	"reservasi": {
+		"add": "Add reservation",
+		"edit": "Edit reservation",
+		"search": "Search name, code or table",
+		"filter": "Filter reservation status",
+		"listTitle": "Reservation list",
+		"todayGuests": "Guests today",
+		"todayCount": "{n} reservations",
+		"confirmedShare": "Confirmed",
+		"upcoming": "{n} upcoming",
+		"noshow7": "No-shows, 7 days",
+		"noshowHint": "down from last week",
+		"confirm": "Confirm reservation",
+		"confirmed": "{name}'s reservation confirmed.",
+		"date": "Date",
+		"time": "Time",
+		"occasion": "Occasion",
+		"col": {
+			"id": "Code",
+			"name": "Booked by",
+			"guests": "Guests",
+			"when": "When",
+			"table": "Table",
+			"status": "Status"
+		},
+		"occ": {
+			"none": "No special occasion",
+			"ulang_tahun": "Birthday",
+			"keluarga": "Family meal",
+			"rapat": "Meeting",
+			"arisan": "Social gathering",
+			"kencan": "Dinner for two"
+		},
+		"chart": {
+			"hour": "Guests per hour today chart",
+			"confirmed": "Confirmed reservation share ring",
+			"noshow": "No-show guests 7 day chart"
+		}
+	},
+	"pesanan": {
+		"add": "New order",
+		"avgWait": "Average wait",
+		"minutes": "{n} min",
+		"activeCount": "{n} active orders",
+		"queue": "Station queue",
+		"queueHint": "not ready yet",
+		"revenue": "Revenue today",
+		"target": "{pct}% of daily target",
+		"chart": {
+			"wait": "Wait time per active order",
+			"queue": "Queue per kitchen station",
+			"revenue": "Revenue today against daily target"
+		},
+		"station": {
+			"wok": "Wok",
+			"laut": "Seafood",
+			"dingin": "Cold",
+			"minuman": "Drinks"
+		},
+		"board": "Kitchen queue",
+		"boardFilter": "Choose queue column",
+		"emptyCol": "No orders.",
+		"advance": {
+			"new": "Start cooking",
+			"cooking": "Mark ready",
+			"ready": "Served"
+		},
+		"moved": "{id} moved to {status}.",
+		"served": "{id} has been served.",
+		"cancel": "Cancel order",
+		"cancelled": "{id} cancelled.",
+		"listTitle": "Order history",
+		"search": "Search code or table",
+		"filter": "Filter payment status",
+		"col": {
+			"id": "Code",
+			"table": "Table",
+			"items": "Items",
+			"total": "Total",
+			"pay": "Payment",
+			"time": "Time",
+			"status": "Status"
+		},
+		"items": "Ordered items",
+		"more": "Add {name}",
+		"less": "Remove {name}",
+		"errItems": "Choose at least one menu item.",
+		"summary": "{n} portions, {total}"
+	},
+	"meja": {
+		"add": "Add table",
+		"edit": "Edit table",
+		"occupancy": "Occupancy",
+		"takenOf": "{taken} of {total} tables",
+		"chart": {
+			"occupancy": "Table occupancy",
+			"seats": "Occupied seats per zone",
+			"seated": "Seated time per occupied table"
+		},
+		"seats": "Seats taken / free",
+		"seatsHint": "guests per zone",
+		"avgSeated": "Average seated",
+		"minutes": "{n} min",
+		"seatedCount": "{n} tables occupied",
+		"mapTitle": "Floor plan",
+		"mapLabel": "Restaurant floor plan",
+		"legend": "Table color legend",
+		"mergeMode": "Join tables",
+		"picked": "{n} of 2 selected",
+		"merge": "Join",
+		"merged": "{name} joined.",
+		"split": "Separate",
+		"splitDone": "{name} separated.",
+		"notAdjacent": "Pick two tables next to each other.",
+		"detail": "Table details",
+		"pickHint": "Pick a table on the plan.",
+		"guests": "Guests",
+		"seatedFor": "Seated for",
+		"reservedAt": "Reserved at",
+		"setStatus": "Change table status",
+		"statusSet": "{name} is now {status}.",
+		"seatsN": "{n} seats",
+		"listTitle": "Table list",
+		"search": "Search table name",
+		"filter": "Filter zone",
+		"col": {
+			"name": "Table",
+			"zone": "Zone",
+			"seats": "Seats",
+			"shape": "Shape",
+			"status": "Status"
+		},
+		"shape": {
+			"round": "Round",
+			"square": "Square",
+			"rect": "Long"
+		}
+	},
+	"menu": {
+		"add": "Add menu item",
+		"edit": "Edit menu item",
+		"search": "Search item name or code",
+		"filter": "Filter menu category",
+		"listTitle": "Menu list",
+		"composition": "Menu items",
+		"categories": "{n} categories",
+		"avgPrice": "Average price",
+		"avgHint": "per category",
+		"availability": "Available",
+		"soldoutCount": "{n} sold out",
+		"top5": "Best sellers",
+		"spicy": "Spice level {n}",
+		"spicyLabel": "Spice level",
+		"spicyLevel": {
+			"0": "0, not spicy",
+			"1": "1, mild",
+			"2": "2, spicy",
+			"3": "3, very spicy"
+		},
+		"veg": "Vegetarian",
+		"halal": "Halal",
+		"toggleAvail": "Availability of {name}",
+		"nowAvailable": "{name} is available again.",
+		"nowSoldout": "{name} marked sold out.",
+		"col": {
+			"name": "Item",
+			"cat": "Category",
+			"price": "Price",
+			"sold": "Sold",
+			"available": "Availability"
+		},
+		"chart": {
+			"composition": "Menu items per category",
+			"avgPrice": "Average price per category",
+			"availability": "Share of menu items available",
+			"top5": "Top five best sellers this month"
+		}
+	},
+	"stok": {
+		"add": "Add ingredient",
+		"edit": "Edit ingredient",
+		"search": "Search ingredient or supplier",
+		"filter": "Filter stock status",
+		"listTitle": "Ingredients",
+		"lowTitle": "Low or out",
+		"lowHint": "of {n} ingredients",
+		"usage7": "Usage, 7 days",
+		"usageHint": "all ingredients combined",
+		"worth": "Inventory value",
+		"worthHint": "by supplier",
+		"unit": "Unit",
+		"minimum": "Minimum stock",
+		"supplier": "Supplier",
+		"restock": "Log purchase",
+		"restockFor": "Log purchase of {name}",
+		"addQty": "Purchased amount ({unit})",
+		"restocked": "Purchase of {name} logged: +{qty} {unit}.",
+		"daysValue": "{n} days",
+		"level": "Stock {qty} {unit}, minimum {min} {unit}",
+		"col": {
+			"name": "Ingredient",
+			"qty": "Stock",
+			"usage": "Usage/day",
+			"days": "Days left",
+			"status": "Status"
+		},
+		"chart": {
+			"state": "Ingredients per stock status",
+			"usage": "Total ingredient usage, last 7 days",
+			"worth": "Inventory value by supplier"
+		}
+	},
+	"laporan": {
+		"period": "Choose report period",
+		"p7": "7 days",
+		"p30": "30 days",
+		"pMonth": "This month",
+		"revenue": "Revenue",
+		"legendCurrent": "This period",
+		"legendPrev": "Previous period",
+		"avgTx": "Average transaction",
+		"txCount": "{n} transactions",
+		"topMenu": "Best sellers",
+		"payMethod": "Payment methods",
+		"methods": "methods",
+		"byCategory": "Revenue by category",
+		"peakHours": "Peak hours",
+		"unitTx": "transactions",
+		"daily": "Daily recap",
+		"search": "Search date",
+		"col": {
+			"date": "Date",
+			"tx": "Transactions",
+			"revenue": "Revenue",
+			"avg": "Average"
+		},
+		"chart": {
+			"revenue": "Line chart of revenue for this period versus the previous period",
+			"avgTx": "Trend of average transaction value per day",
+			"topMenu": "Six best selling menu items by quantity sold",
+			"pay": "Payment method breakdown",
+			"category": "Revenue by menu category, last 7 days",
+			"heat": "Heatmap of transactions by weekday and hour",
+			"txPerDay": "Transactions per day"
+		}
+	},
+	"home": {
+		"title": "Home",
+		"shift": "Lunch shift",
+		"revenue": "14-day revenue",
+		"last14": "Last 14 days",
+		"prev14": "Previous 14",
+		"sparkLabel": "Revenue trend, last 14 days",
+		"revenueChart": "Revenue for the last 14 days compared with the 14 days before",
+		"categories": "Menu mix",
+		"days14": "14 days",
+		"categoriesChart": "Sales mix by menu category",
+		"todo": "Needs action",
+		"act": {
+			"stock": "Low or empty stock",
+			"rsv": "Pending reservations",
+			"orders": "Orders waiting over 15 min",
+			"tables": "Tables booked in 30 min"
+		},
+		"busy": "Busy hours",
+		"tx": "transactions",
+		"busyChart": "Heatmap of transactions by day and hour",
+		"daysLeft": "Days left",
+		"perDay": "Needed per day",
+		"target": "Month target",
+		"targetChart": "Progress toward this month's revenue target",
+		"topMenu": "Top dishes",
+		"topMenuChart": "Ranking of best-selling dishes",
+		"byCategory": "Revenue by category",
+		"byCategoryChart": "Revenue by category over 7 days",
+		"funnel": {
+			"title": "Reservation flow",
+			"chart": "Reservation flow from booked to arrived to paid",
+			"booked": "Booked",
+			"came": "Arrived",
+			"paid": "Paid"
+		}
+	},
+	"auth": {
+		"back": "Back to website",
+		"demoNote": "Demo mode: sample data, any 6-digit PIN is accepted.",
+		"band": {
+			"login": "Entry ticket",
+			"register": "Sign-up ticket",
+			"forgot": "Recover access"
+		},
+		"role": {
+			"owner": "Owner",
+			"ownerDesc": "Reports and settings",
+			"cashier": "Cashier",
+			"cashierDesc": "Bills and payments",
+			"waiter": "Waiter",
+			"waiterDesc": "Tables and orders",
+			"cook": "Cook",
+			"cookDesc": "Kitchen queue"
+		},
+		"login": {
+			"title": "Sign in",
+			"pickRole": "Choose your role",
+			"change": "Change role",
+			"ownerHint": "Email and password",
+			"pinHint": "6-digit PIN",
+			"pinForgot": "Forgot your PIN? Ask the owner.",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"success": "Welcome, {role}.",
+			"noAccount": "Restaurant not registered?",
+			"register": "Sign up"
+		},
+		"pin": {
+			"label": "Enter PIN",
+			"checking": "Checking PIN…",
+			"filled": "{n} of {total} digits entered",
+			"key": "Digit {n}",
+			"delete": "Delete one digit",
+			"clear": "Clear PIN"
+		},
+		"reg": {
+			"title": "Sign up",
+			"stepsLabel": "Sign-up steps",
+			"step1": "Restaurant",
+			"step2": "Owner",
+			"step3": "Hours",
+			"h1": "Restaurant details",
+			"h2": "Owner details",
+			"h3": "Opening hours",
+			"restaurant": "Restaurant name",
+			"restaurantPh": "Dapur Laguna",
+			"city": "City",
+			"cityPh": "Semarang",
+			"tables": "Number of tables",
+			"owner": "Owner name",
+			"open": "Opens",
+			"close": "Closes",
+			"timeOrder": "Closing time must be after opening time.",
+			"agree": "I agree to the terms and conditions.",
+			"agreeRequired": "Tick the agreement to continue.",
+			"back": "Back",
+			"next": "Next",
+			"finish": "Open restaurant",
+			"success": "{name} is registered.",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in"
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"submit": "Send link",
+			"sentTitle": "Link sent to",
+			"staffNote": "Staff who forgot their PIN: ask the owner to reset it.",
+			"back": "Back to sign in"
+		}
+	},
+	"landing": {
+		"title": "Coastal peranakan restaurant in Semarang",
+		"nav": {
+			"label": "Main menu",
+			"menu": "Menu",
+			"paket": "Sets",
+			"cerita": "Story",
+			"ulasan": "Reviews",
+			"lokasi": "Visit",
+			"book": "Book",
+			"login": "Log in",
+			"staffLabel": "Staff log in"
+		},
+		"hero": {
+			"sceneLabel": "A plate under a lifting metal cloche, a young coconut drink and a bowl of chilli sauce on a linen tablecloth",
+			"sub": "A coastal peranakan restaurant in Tanjung Mas, Semarang. Crisp bamboo shoot spring rolls, village fried rice, black pepper crab and ice cold young coconut.",
+			"book": "Book a table",
+			"menu": "See the menu",
+			"hours": "Open daily, 10 am to 10 pm",
+			"address": "Jl. Kampung Laut No. 12, Tanjung Mas, Semarang",
+			"hint": "Scroll slowly, we are lifting the lid."
+		},
+		"stations": [
+			{
+				"n": "Semarang Bamboo Shoot Spring Roll",
+				"d": "Young bamboo shoots, prawn and egg in a thin wrapper, fried until it crackles. Served with garlic dipping sauce.",
+				"p": 38000,
+				"tag": "Three pieces, halal",
+				"hot": false
+			},
+			{
+				"n": "Laguna Village Fried Rice",
+				"d": "Day old rice, a big wok, a bigger flame. Grilled shrimp paste and sweet soy, topped with a sunny side up egg.",
+				"p": 48000,
+				"tag": "Mildly spicy",
+				"hot": true
+			},
+			{
+				"n": "Mushroom and Broccoli Chop Suey",
+				"d": "Broccoli, shiitake and bamboo shoots, stir fried fast so they stay crisp. Made for sharing across the table.",
+				"p": 52000,
+				"tag": "Vegetarian",
+				"hot": false
+			}
+		],
+		"station": {
+			"of": "Stop {i} of {n}"
+		},
+		"photo": {
+			"lumpia": "A plate of fried spring rolls with chilli sauce, dark sauce and pickles",
+			"nasigoreng": "Fried rice with tomato slices, lettuce and glazed meat on a white plate",
+			"capcay": "Stir fried broccoli and mushrooms on a white plate with a bowl of rice behind",
+			"meja": "A round wooden table with a candle in glass and a menu book at night",
+			"ruang": "A warm dining room with white clothed tables seen through a window",
+			"lampion": "Warm glowing bamboo lanterns hanging from the ceiling",
+			"lilin": "A candle in a glass on a wooden table"
+		},
+		"menu": {
+			"title": "The menu board",
+			"caption": "The menu shifts a little with the day's catch. Ask your server before ordering crab.",
+			"halal": "Everything is halal.",
+			"legendHot": "heat level",
+			"legendVeg": "no meat",
+			"tabs": "Menu categories",
+			"hot": "Heat level {n}",
+			"veg": "No meat",
+			"cats": [
+				{
+					"k": "pembuka",
+					"label": "Starters",
+					"items": [
+						{
+							"n": "Lumpia Semarang Rebung",
+							"d": "Young bamboo shoots, prawn and egg in a thin wrapper, fried until it crackles. Three pieces with garlic sauce.",
+							"p": 38000
+						},
+						{
+							"n": "Lumpia Goreng Sayur",
+							"d": "Carrot, cabbage and glass noodles. Good for those who skip meat.",
+							"p": 34000,
+							"v": true
+						},
+						{
+							"n": "Siomay Udang",
+							"d": "Steamed to order, served with citrus chilli sauce.",
+							"p": 42000
+						},
+						{
+							"n": "Tahu Walik Udang",
+							"d": "Inside-out tofu filled with minced prawn, fried crisp.",
+							"p": 36000,
+							"s": 1
+						},
+						{
+							"n": "Sop Asparagus Kepiting",
+							"d": "Thick soup with crab meat and egg.",
+							"p": 58000
+						}
+					]
+				},
+				{
+					"k": "nasi",
+					"label": "Rice & Noodles",
+					"items": [
+						{
+							"n": "Nasi Goreng Kampung Laguna",
+							"d": "Grilled shrimp paste, sweet soy, fried egg and pickles.",
+							"p": 48000,
+							"s": 1
+						},
+						{
+							"n": "Nasi Goreng Seafood",
+							"d": "Prawn, squid and sliced green chilli.",
+							"p": 58000,
+							"s": 1
+						},
+						{
+							"n": "Mi Goreng Jawa",
+							"d": "Egg noodles, meatballs, mustard greens and fried shallots.",
+							"p": 44000,
+							"s": 1
+						},
+						{
+							"n": "Kwetiau Siram Sapi",
+							"d": "Crisp fried flat noodles under a thick beef gravy.",
+							"p": 56000
+						},
+						{
+							"n": "Cap Cay Jamur Brokoli",
+							"d": "Broccoli, shiitake and bamboo shoots, quickly stir fried.",
+							"p": 52000,
+							"v": true
+						},
+						{
+							"n": "Nasi Hainan Ayam",
+							"d": "Poached chicken, stock rice and ginger chilli sauce.",
+							"p": 46000
+						}
+					]
+				},
+				{
+					"k": "laut",
+					"label": "Seafood",
+					"items": [
+						{
+							"n": "Kepiting Saus Lada Hitam",
+							"d": "One crab of about 600 grams, cracked in the kitchen so it is easy to eat.",
+							"p": 165000,
+							"s": 2
+						},
+						{
+							"n": "Kepiting Saus Padang",
+							"d": "Thick sweet and spicy sauce, great with white rice.",
+							"p": 165000,
+							"s": 3
+						},
+						{
+							"n": "Udang Goreng Mentega",
+							"d": "Large prawns, butter, garlic and curry leaves.",
+							"p": 85000
+						},
+						{
+							"n": "Ikan Kakap Bakar Kecap",
+							"d": "Charcoal grilled, brushed with sweet soy and shallot.",
+							"p": 98000,
+							"s": 1
+						},
+						{
+							"n": "Cumi Goreng Tepung",
+							"d": "Light batter, never chewy, shrimp paste chilli on the side.",
+							"p": 72000
+						},
+						{
+							"n": "Kerang Dara Rebus Sambal",
+							"d": "Briefly boiled, doused in fiery shallot chilli.",
+							"p": 54000,
+							"s": 3
+						}
+					]
+				},
+				{
+					"k": "minuman",
+					"label": "Drinks",
+					"items": [
+						{
+							"n": "Es Kelapa Muda",
+							"d": "Young coconut water and flesh over round ice.",
+							"p": 22000,
+							"v": true
+						},
+						{
+							"n": "Teh Jahe Hangat",
+							"d": "Smashed ginger and rock sugar.",
+							"p": 18000,
+							"v": true
+						},
+						{
+							"n": "Es Jeruk Peras",
+							"d": "Fresh pressed orange, no syrup.",
+							"p": 18000,
+							"v": true
+						},
+						{
+							"n": "Es Teler Laguna",
+							"d": "Avocado, jackfruit, young coconut and milk.",
+							"p": 28000,
+							"v": true
+						},
+						{
+							"n": "Kopi Susu Gula Aren",
+							"d": "Robusta coffee with palm sugar.",
+							"p": 24000,
+							"v": true
+						}
+					]
+				},
+				{
+					"k": "penutup",
+					"label": "Desserts",
+					"items": [
+						{
+							"n": "Pisang Goreng Keju",
+							"d": "Kepok banana, grated cheese and condensed milk.",
+							"p": 26000,
+							"v": true
+						},
+						{
+							"n": "Kue Moho Kukus",
+							"d": "Blooming, soft and gently sweet.",
+							"p": 22000,
+							"v": true
+						},
+						{
+							"n": "Es Podeng",
+							"d": "Old school coconut and chocolate ice cream.",
+							"p": 24000,
+							"v": true
+						},
+						{
+							"n": "Bubur Kacang Hijau",
+							"d": "Savoury coconut milk and black glutinous rice.",
+							"p": 24000,
+							"v": true
+						}
+					]
+				}
+			]
+		},
+		"paket": {
+			"title": "Eating together costs less",
+			"note": "Sets with crab, and groups above 8, are booked a day ahead.",
+			"book": "Book a table",
+			"items": [
+				{
+					"n": "Family Set",
+					"who": "4 to 5 people",
+					"lines": [
+						"Black pepper crab, one whole",
+						"Butter fried prawns",
+						"Mushroom and broccoli chop suey",
+						"Five portions of steamed rice",
+						"Four glasses of es teler"
+					],
+					"p": 429000
+				},
+				{
+					"n": "Set for Two",
+					"who": "2 people",
+					"lines": [
+						"Village fried rice",
+						"Bamboo shoot spring rolls",
+						"Crispy fried squid",
+						"Two young coconut drinks"
+					],
+					"p": 189000
+				},
+				{
+					"n": "Arisan Set",
+					"who": "10 people",
+					"lines": [
+						"Padang style crab, two whole",
+						"Grilled snapper, two whole",
+						"Unlimited rice and vegetables",
+						"Unlimited orange juice"
+					],
+					"p": 899000
+				}
+			]
+		},
+		"story": {
+			"title": "From a spring roll cart outside the house",
+			"p1": "In 2014 Ibu Lanny sold spring rolls from a cart outside her home in Tanjung Mas. Her first customers were the parking attendant and fishermen back from the sea.",
+			"p2": "Today the kitchen has six wok burners and twenty two tables, but the spring roll recipe has not changed. The wrappers are still made and folded by hand every morning.",
+			"quote": "If guests go home and forgot to check the time, we did our job.",
+			"by": "Ibu Lanny, owner",
+			"note": "The terrace tables face the sea. Best when the sun goes down.",
+			"cooksTitle": "The people behind the wok",
+			"cooks": [
+				{
+					"n": "Koh Hendra",
+					"i": "KH",
+					"r": "Wok chef, big flame since 2009"
+				},
+				{
+					"n": "Ci Marlina",
+					"i": "CM",
+					"r": "Spring rolls and siomay, the fastest folding hands"
+				},
+				{
+					"n": "Mas Danu",
+					"i": "MD",
+					"r": "Grill and crab"
+				}
+			],
+			"busyTitle": "When it is busy, when it is calm",
+			"busyAria": "Chart of how busy we are from 10 am to 9 pm: lunch peak around 1 pm and evening peak around 7 to 8 pm",
+			"busyNote": "Busy from 12:30 to 1:30 pm and 7:00 to 8:30 pm. For a calm meal, come before 11:30 am or after 9 pm."
+		},
+		"reviews": {
+			"title": "What diners say",
+			"prev": "Previous review",
+			"next": "Next review",
+			"items": [
+				{
+					"q": "The black pepper crab was spicy just right, and the staff helped crack the claws. My kid, who is usually fussy, finished two plates of rice.",
+					"n": "Maya P.",
+					"c": "family dinner, Saturday"
+				},
+				{
+					"q": "We booked a terrace table at five and got the sunset. The coconut drink is real young coconut, not syrup.",
+					"n": "Bayu S.",
+					"c": "date night, Friday"
+				},
+				{
+					"q": "We were 12 at an arisan, the tables were joined neatly and food came out almost together. Few places manage that.",
+					"n": "Bu Ratna",
+					"c": "neighbourhood arisan, Sunday lunch"
+				},
+				{
+					"q": "The spring rolls remind me of snacks from primary school. Thin wrapper, and the bamboo shoots do not smell.",
+					"n": "Pak Agus",
+					"c": "office lunch, Wednesday"
+				}
+			]
+		},
+		"faq": {
+			"title": "Often asked",
+			"sub": "Cannot find your answer? Call us during opening hours.",
+			"items": [
+				{
+					"q": "Is everything halal?",
+					"a": "Yes. Our kitchen uses no pork and no alcohol at all."
+				},
+				{
+					"q": "Do I need to book?",
+					"a": "For weekends and groups above 6, yes please. On weekdays you can usually walk in. Tables are held for 15 minutes past the booking time."
+				},
+				{
+					"q": "Is there parking?",
+					"a": "Yes, about 20 cars and 40 motorbikes in the side yard. On weekends an attendant helps out."
+				},
+				{
+					"q": "Can I bring a birthday cake?",
+					"a": "Of course. Tell us when you book and we will have plates and candles ready. No cake cutting fee."
+				},
+				{
+					"q": "Are there baby chairs and kids' dishes?",
+					"a": "We have three baby chairs. Mild fried rice and vegetable spring rolls are the usual kid picks."
+				},
+				{
+					"q": "How can I pay?",
+					"a": "Cash, QRIS, debit and credit cards. We can split the bill per person on request."
+				}
+			]
+		},
+		"visit": {
+			"title": "Come to Tanjung Mas",
+			"mapLabel": "Simple map: Dapur Laguna sits on the corner of Jalan Kampung Laut, near the fishing pier",
+			"sea": "Java Sea",
+			"road": "Jl. Kampung Laut",
+			"mapPort": "Fishing pier",
+			"address": "Jl. Kampung Laut No. 12, Tanjung Mas, North Semarang",
+			"phone": "0812-5550-1234",
+			"parking": "Parking in the side yard, 20 cars and 40 motorbikes.",
+			"hours": [
+				{
+					"d": "Monday to Thursday",
+					"t": "10 am to 10 pm"
+				},
+				{
+					"d": "Friday to Sunday",
+					"t": "10 am to 11 pm"
+				},
+				{
+					"d": "Public holidays",
+					"t": "10 am to 11 pm"
+				}
+			],
+			"formTitle": "Book a table",
+			"date": "Date",
+			"time": "Time",
+			"guests": "Guests",
+			"note": "Notes, such as a baby chair or birthday cake",
+			"submit": "Send booking",
+			"sent": "{name}'s booking is noted.",
+			"doneTitle": "Thank you, {name}.",
+			"guestsN": "{n} guests",
+			"doneNote": "We call to confirm before your booking time. Tables are held for 15 minutes.",
+			"again": "Make another booking",
+			"wa": "Ask on WhatsApp",
+			"waTitle": "Dapur Laguna on WhatsApp",
+			"waText": "Message this number during opening hours. Messages outside opening hours get a reply the next morning."
+		},
+		"footer": {
+			"tag": "Coastal peranakan cooking, since 2014.",
+			"visit": "Address",
+			"contact": "Contact",
+			"social": "Instagram @dapurlaguna",
+			"hours": "Opening hours",
+			"hoursText": "Daily 10 am to 10 pm",
+			"rights": "Dapur Laguna, Tanjung Mas, Semarang.",
+			"staff": "Staff log in",
+			"credit": "Template by SumberDev"
+		}
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "That address does not exist, or the page has moved.",
+		"home": "Go to website"
+	}
+}

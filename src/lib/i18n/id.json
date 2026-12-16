@@ -1,0 +1,924 @@
+{
+	"brand": {
+		"name": "Dapur Laguna"
+	},
+	"meta": {
+		"description": "Dapur Laguna, restoran masakan pesisir peranakan di Tanjung Mas, Semarang. Lumpia rebung, nasi goreng kampung, kepiting lada hitam, dan es kelapa muda. Reservasi meja lewat website."
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"dashboard": "Beranda",
+		"reservasi": "Reservasi",
+		"pesanan": "Pesanan & Dapur",
+		"meja": "Denah Meja",
+		"menu": "Menu",
+		"stok": "Stok Dapur",
+		"laporan": "Laporan"
+	},
+	"navbar": {
+		"open": "{taken} dari {total} meja terisi",
+		"profile": "Ibu Lanny, pemilik",
+		"logout": "Keluar"
+	},
+	"sidebar": {
+		"website": "Lihat website"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"export": "Ekspor",
+		"all": "Semua",
+		"reset": "Atur ulang"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "{item} akan dihapus dari daftar. Tindakan ini tidak bisa dibatalkan."
+	},
+	"toast": {
+		"created": "Data baru ditambahkan.",
+		"updated": "Perubahan disimpan.",
+		"deleted": "Data dihapus.",
+		"exportStarted": "Ekspor disiapkan (demo)."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"integer": "Masukkan bilangan bulat 0 atau lebih."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"name": "Nama",
+		"phone": "Nomor telepon",
+		"notes": "Catatan"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Belum ada data yang cocok.",
+		"showing": "{from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"status": {
+		"pending": "Menunggu",
+		"confirmed": "Dikonfirmasi",
+		"seated": "Hadir",
+		"cancelled": "Batal",
+		"noshow": "Tidak datang",
+		"new": "Baru",
+		"cooking": "Dimasak",
+		"ready": "Siap saji",
+		"paid": "Lunas",
+		"unpaid": "Belum bayar",
+		"free": "Kosong",
+		"occupied": "Terisi",
+		"reserved": "Dipesan",
+		"ok": "Aman",
+		"low": "Menipis",
+		"out": "Habis",
+		"available": "Tersedia",
+		"soldout": "Habis"
+	},
+	"pay": {
+		"qris": "QRIS",
+		"cash": "Tunai",
+		"card": "Kartu",
+		"ewallet": "Dompet digital"
+	},
+	"cat": {
+		"pembuka": "Pembuka",
+		"nasi": "Nasi & Mi",
+		"laut": "Hidangan Laut",
+		"minuman": "Minuman",
+		"penutup": "Penutup"
+	},
+	"zone": {
+		"teras": "Teras Laut",
+		"dalam": "Ruang Dalam",
+		"keluarga": "Ruang Keluarga"
+	},
+	"weekday": {
+		"mon": "Sen",
+		"tue": "Sel",
+		"wed": "Rab",
+		"thu": "Kam",
+		"fri": "Jum",
+		"sat": "Sab",
+		"sun": "Min"
+	},
+	"reservasi": {
+		"add": "Tambah reservasi",
+		"edit": "Ubah reservasi",
+		"search": "Cari nama, kode, atau meja",
+		"filter": "Filter status reservasi",
+		"listTitle": "Daftar reservasi",
+		"todayGuests": "Tamu hari ini",
+		"todayCount": "{n} reservasi",
+		"confirmedShare": "Sudah konfirmasi",
+		"upcoming": "{n} akan datang",
+		"noshow7": "Tidak datang, 7 hari",
+		"noshowHint": "turun dari minggu lalu",
+		"confirm": "Konfirmasi reservasi",
+		"confirmed": "Reservasi {name} dikonfirmasi.",
+		"date": "Tanggal",
+		"time": "Jam",
+		"occasion": "Acara",
+		"col": {
+			"id": "Kode",
+			"name": "Pemesan",
+			"guests": "Tamu",
+			"when": "Waktu",
+			"table": "Meja",
+			"status": "Status"
+		},
+		"occ": {
+			"none": "Tanpa acara khusus",
+			"ulang_tahun": "Ulang tahun",
+			"keluarga": "Makan keluarga",
+			"rapat": "Rapat",
+			"arisan": "Arisan",
+			"kencan": "Makan malam berdua"
+		},
+		"chart": {
+			"hour": "Grafik tamu per jam hari ini",
+			"confirmed": "Cincin persen reservasi terkonfirmasi",
+			"noshow": "Grafik tamu tidak datang 7 hari"
+		}
+	},
+	"pesanan": {
+		"add": "Pesanan baru",
+		"avgWait": "Rata-rata tunggu",
+		"minutes": "{n} mnt",
+		"activeCount": "{n} pesanan aktif",
+		"queue": "Antrean stasiun",
+		"queueHint": "belum siap saji",
+		"revenue": "Omzet hari ini",
+		"target": "{pct}% dari target harian",
+		"chart": {
+			"wait": "Waktu tunggu per pesanan aktif",
+			"queue": "Antrean per stasiun dapur",
+			"revenue": "Omzet hari ini terhadap target harian"
+		},
+		"station": {
+			"wok": "Wok",
+			"laut": "Laut",
+			"dingin": "Dingin",
+			"minuman": "Minuman"
+		},
+		"board": "Antrean dapur",
+		"boardFilter": "Pilih kolom antrean",
+		"emptyCol": "Tidak ada pesanan.",
+		"advance": {
+			"new": "Mulai masak",
+			"cooking": "Tandai siap",
+			"ready": "Sudah disajikan"
+		},
+		"moved": "{id} pindah ke {status}.",
+		"served": "{id} selesai disajikan.",
+		"cancel": "Batalkan pesanan",
+		"cancelled": "{id} dibatalkan.",
+		"listTitle": "Riwayat pesanan",
+		"search": "Cari kode atau meja",
+		"filter": "Filter status pembayaran",
+		"col": {
+			"id": "Kode",
+			"table": "Meja",
+			"items": "Item",
+			"total": "Total",
+			"pay": "Bayar",
+			"time": "Waktu",
+			"status": "Status"
+		},
+		"items": "Menu dipesan",
+		"more": "Tambah {name}",
+		"less": "Kurangi {name}",
+		"errItems": "Pilih minimal satu menu.",
+		"summary": "{n} porsi, {total}"
+	},
+	"meja": {
+		"add": "Tambah meja",
+		"edit": "Ubah meja",
+		"occupancy": "Okupansi",
+		"takenOf": "{taken} dari {total} meja",
+		"chart": {
+			"occupancy": "Okupansi meja",
+			"seats": "Kursi terisi per zona",
+			"seated": "Lama duduk per meja terisi"
+		},
+		"seats": "Kursi terisi / kosong",
+		"seatsHint": "tamu per zona",
+		"avgSeated": "Rata-rata duduk",
+		"minutes": "{n} mnt",
+		"seatedCount": "{n} meja terisi",
+		"mapTitle": "Denah",
+		"mapLabel": "Denah meja restoran",
+		"legend": "Keterangan warna meja",
+		"mergeMode": "Gabung meja",
+		"picked": "{n} dari 2 dipilih",
+		"merge": "Gabung",
+		"merged": "{name} digabung.",
+		"split": "Pisah",
+		"splitDone": "{name} dipisah.",
+		"notAdjacent": "Pilih dua meja yang berdekatan.",
+		"detail": "Detail meja",
+		"pickHint": "Pilih meja di denah.",
+		"guests": "Tamu",
+		"seatedFor": "Lama duduk",
+		"reservedAt": "Dipesan jam",
+		"setStatus": "Ubah status meja",
+		"statusSet": "{name} sekarang {status}.",
+		"seatsN": "{n} kursi",
+		"listTitle": "Daftar meja",
+		"search": "Cari nama meja",
+		"filter": "Filter zona",
+		"col": {
+			"name": "Meja",
+			"zone": "Zona",
+			"seats": "Kursi",
+			"shape": "Bentuk",
+			"status": "Status"
+		},
+		"shape": {
+			"round": "Bulat",
+			"square": "Persegi",
+			"rect": "Panjang"
+		}
+	},
+	"menu": {
+		"add": "Tambah menu",
+		"edit": "Ubah menu",
+		"search": "Cari nama atau kode menu",
+		"filter": "Filter kategori menu",
+		"listTitle": "Daftar menu",
+		"composition": "Jumlah menu",
+		"categories": "{n} kategori",
+		"avgPrice": "Harga rata-rata",
+		"avgHint": "per kategori",
+		"availability": "Tersedia",
+		"soldoutCount": "{n} habis",
+		"top5": "Terlaris",
+		"spicy": "Pedas tingkat {n}",
+		"spicyLabel": "Tingkat pedas",
+		"spicyLevel": {
+			"0": "0, tidak pedas",
+			"1": "1, sedikit pedas",
+			"2": "2, pedas",
+			"3": "3, sangat pedas"
+		},
+		"veg": "Vegetarian",
+		"halal": "Halal",
+		"toggleAvail": "Ketersediaan {name}",
+		"nowAvailable": "{name} tersedia kembali.",
+		"nowSoldout": "{name} ditandai habis.",
+		"col": {
+			"name": "Menu",
+			"cat": "Kategori",
+			"price": "Harga",
+			"sold": "Terjual",
+			"available": "Ketersediaan"
+		},
+		"chart": {
+			"composition": "Jumlah menu per kategori",
+			"avgPrice": "Harga rata-rata per kategori",
+			"availability": "Porsi menu yang tersedia",
+			"top5": "Lima menu terlaris bulan ini"
+		}
+	},
+	"stok": {
+		"add": "Tambah bahan",
+		"edit": "Ubah bahan",
+		"search": "Cari bahan atau pemasok",
+		"filter": "Filter status stok",
+		"listTitle": "Daftar bahan",
+		"lowTitle": "Menipis atau habis",
+		"lowHint": "dari {n} bahan",
+		"usage7": "Pemakaian 7 hari",
+		"usageHint": "total semua bahan",
+		"worth": "Nilai persediaan",
+		"worthHint": "per pemasok",
+		"unit": "Satuan",
+		"minimum": "Stok minimum",
+		"supplier": "Pemasok",
+		"restock": "Catat belanja",
+		"restockFor": "Catat belanja {name}",
+		"addQty": "Jumlah belanja ({unit})",
+		"restocked": "Belanja {name} dicatat: +{qty} {unit}.",
+		"daysValue": "{n} hari",
+		"level": "Stok {qty} {unit}, minimum {min} {unit}",
+		"col": {
+			"name": "Bahan",
+			"qty": "Stok",
+			"usage": "Pemakaian/hari",
+			"days": "Sisa hari",
+			"status": "Status"
+		},
+		"chart": {
+			"state": "Jumlah bahan per status stok",
+			"usage": "Total pemakaian bahan 7 hari terakhir",
+			"worth": "Nilai persediaan per pemasok"
+		}
+	},
+	"laporan": {
+		"period": "Pilih periode laporan",
+		"p7": "7 hari",
+		"p30": "30 hari",
+		"pMonth": "Bulan ini",
+		"revenue": "Omzet",
+		"legendCurrent": "Periode ini",
+		"legendPrev": "Periode sebelumnya",
+		"avgTx": "Rata-rata transaksi",
+		"txCount": "{n} transaksi",
+		"topMenu": "Menu terlaris",
+		"payMethod": "Metode bayar",
+		"methods": "metode",
+		"byCategory": "Omzet per kategori",
+		"peakHours": "Jam sibuk",
+		"unitTx": "transaksi",
+		"daily": "Rekap harian",
+		"search": "Cari tanggal",
+		"col": {
+			"date": "Tanggal",
+			"tx": "Transaksi",
+			"revenue": "Omzet",
+			"avg": "Rata-rata"
+		},
+		"chart": {
+			"revenue": "Grafik garis omzet periode ini dibanding periode sebelumnya",
+			"avgTx": "Tren rata-rata nilai transaksi per hari",
+			"topMenu": "Enam menu terlaris berdasarkan jumlah terjual",
+			"pay": "Komposisi metode pembayaran",
+			"category": "Omzet per kategori menu, 7 hari terakhir",
+			"heat": "Peta panas jumlah transaksi per hari dan jam",
+			"txPerDay": "Jumlah transaksi per hari"
+		}
+	},
+	"home": {
+		"title": "Beranda",
+		"shift": "Shift siang",
+		"revenue": "Omzet 14 hari",
+		"last14": "14 hari ini",
+		"prev14": "14 hari lalu",
+		"sparkLabel": "Tren omzet 14 hari terakhir",
+		"revenueChart": "Grafik omzet 14 hari terakhir dibanding 14 hari sebelumnya",
+		"categories": "Komposisi menu",
+		"days14": "14 hari",
+		"categoriesChart": "Komposisi penjualan per kategori menu",
+		"todo": "Perlu tindakan",
+		"act": {
+			"stock": "Stok menipis atau habis",
+			"rsv": "Reservasi menunggu",
+			"orders": "Pesanan tunggu lebih dari 15 menit",
+			"tables": "Meja dipesan 30 menit lagi"
+		},
+		"busy": "Jam sibuk",
+		"tx": "transaksi",
+		"busyChart": "Peta panas transaksi per hari dan jam",
+		"daysLeft": "Sisa hari",
+		"perDay": "Perlu per hari",
+		"target": "Target bulan ini",
+		"targetChart": "Capaian target omzet bulan ini",
+		"topMenu": "Menu terlaris",
+		"topMenuChart": "Peringkat menu terlaris",
+		"byCategory": "Omzet per kategori",
+		"byCategoryChart": "Omzet per kategori selama 7 hari",
+		"funnel": {
+			"title": "Alur reservasi",
+			"chart": "Alur reservasi dari pesan, datang, sampai bayar",
+			"booked": "Reservasi",
+			"came": "Datang",
+			"paid": "Bayar"
+		}
+	},
+	"auth": {
+		"back": "Kembali ke website",
+		"demoNote": "Mode demo: data contoh, PIN 6 digit apa pun diterima.",
+		"band": {
+			"login": "Tiket masuk",
+			"register": "Tiket daftar",
+			"forgot": "Pulihkan akses"
+		},
+		"role": {
+			"owner": "Pemilik",
+			"ownerDesc": "Laporan dan pengaturan",
+			"cashier": "Kasir",
+			"cashierDesc": "Tagihan dan pembayaran",
+			"waiter": "Pelayan",
+			"waiterDesc": "Meja dan pesanan",
+			"cook": "Juru masak",
+			"cookDesc": "Antrean dapur"
+		},
+		"login": {
+			"title": "Masuk",
+			"pickRole": "Pilih peran Anda",
+			"change": "Ganti peran",
+			"ownerHint": "Email dan kata sandi",
+			"pinHint": "PIN 6 digit",
+			"pinForgot": "Lupa PIN? Hubungi pemilik.",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"success": "Selamat datang, {role}.",
+			"noAccount": "Restoran belum terdaftar?",
+			"register": "Daftar"
+		},
+		"pin": {
+			"label": "Ketik PIN",
+			"checking": "Memeriksa PIN…",
+			"filled": "{n} dari {total} digit terisi",
+			"key": "Angka {n}",
+			"delete": "Hapus satu digit",
+			"clear": "Kosongkan PIN"
+		},
+		"reg": {
+			"title": "Daftar",
+			"stepsLabel": "Langkah pendaftaran",
+			"step1": "Restoran",
+			"step2": "Pemilik",
+			"step3": "Jam buka",
+			"h1": "Data restoran",
+			"h2": "Data pemilik",
+			"h3": "Jam buka",
+			"restaurant": "Nama restoran",
+			"restaurantPh": "Dapur Laguna",
+			"city": "Kota",
+			"cityPh": "Semarang",
+			"tables": "Jumlah meja",
+			"owner": "Nama pemilik",
+			"open": "Buka",
+			"close": "Tutup",
+			"timeOrder": "Jam tutup harus setelah jam buka.",
+			"agree": "Saya setuju dengan syarat dan ketentuan.",
+			"agreeRequired": "Centang persetujuan untuk melanjutkan.",
+			"back": "Kembali",
+			"next": "Lanjut",
+			"finish": "Buka restoran",
+			"success": "{name} berhasil didaftarkan.",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk"
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"submit": "Kirim tautan",
+			"sentTitle": "Tautan terkirim ke",
+			"staffNote": "Staf yang lupa PIN: hubungi pemilik untuk mengatur ulang.",
+			"back": "Kembali ke halaman masuk"
+		}
+	},
+	"landing": {
+		"title": "Restoran masakan pesisir peranakan di Semarang",
+		"nav": {
+			"label": "Menu utama",
+			"menu": "Menu",
+			"paket": "Paket",
+			"cerita": "Cerita",
+			"ulasan": "Ulasan",
+			"lokasi": "Lokasi",
+			"book": "Reservasi",
+			"login": "Masuk",
+			"staffLabel": "Masuk untuk staf restoran"
+		},
+		"hero": {
+			"sceneLabel": "Piring dengan tudung logam yang terangkat, gelas es kelapa, dan mangkuk sambal di atas taplak linen",
+			"sub": "Restoran masakan pesisir peranakan di Tanjung Mas, Semarang. Lumpia rebung yang renyah, nasi goreng kampung, kepiting lada hitam, dan es kelapa muda yang dingin.",
+			"book": "Reservasi meja",
+			"menu": "Lihat menu",
+			"hours": "Buka setiap hari, 10.00 sampai 22.00",
+			"address": "Jl. Kampung Laut No. 12, Tanjung Mas, Semarang",
+			"hint": "Gulir pelan, kami angkat tudungnya."
+		},
+		"stations": [
+			{
+				"n": "Lumpia Semarang Rebung",
+				"d": "Rebung muda, udang, dan telur dibungkus kulit tipis, digoreng sampai bunyinya krenyes. Cocolannya saus bawang putih.",
+				"p": 38000,
+				"tag": "Tiga potong, halal",
+				"hot": false
+			},
+			{
+				"n": "Nasi Goreng Kampung Laguna",
+				"d": "Nasi dingin semalam, wajan besar, api besar. Bumbunya terasi bakar dan kecap manis, ditutup telur mata sapi.",
+				"p": 48000,
+				"tag": "Pedas ringan",
+				"hot": true
+			},
+			{
+				"n": "Cap Cay Jamur Brokoli",
+				"d": "Brokoli, jamur shiitake, dan rebung ditumis cepat di wok sampai masih renyah. Enak dibagi satu meja.",
+				"p": 52000,
+				"tag": "Vegetarian",
+				"hot": false
+			}
+		],
+		"station": {
+			"of": "Stasiun {i} dari {n}"
+		},
+		"photo": {
+			"lumpia": "Sepiring lumpia goreng dengan saus cabai, saus hitam, dan acar",
+			"nasigoreng": "Nasi goreng dengan irisan tomat, selada, dan potongan daging kecap di piring putih",
+			"capcay": "Tumisan brokoli dan jamur di piring putih, semangkuk nasi di belakangnya",
+			"meja": "Meja kayu bulat dengan lilin dalam gelas dan buku menu di malam hari",
+			"ruang": "Ruang makan hangat dengan meja berlapis taplak putih dilihat dari balik jendela",
+			"lampion": "Lampion bambu menyala hangat menggantung di langit-langit",
+			"lilin": "Lilin dalam gelas di atas meja kayu"
+		},
+		"menu": {
+			"title": "Papan menu",
+			"caption": "Menu berubah sedikit mengikuti tangkapan nelayan hari itu. Tanya pelayan sebelum memesan kepiting.",
+			"halal": "Semua menu halal.",
+			"legendHot": "tingkat pedas",
+			"legendVeg": "tanpa daging",
+			"tabs": "Kategori menu",
+			"hot": "Pedas tingkat {n}",
+			"veg": "Tanpa daging",
+			"cats": [
+				{
+					"k": "pembuka",
+					"label": "Pembuka",
+					"items": [
+						{
+							"n": "Lumpia Semarang Rebung",
+							"d": "Rebung muda, udang, dan telur dalam kulit tipis, digoreng sampai krenyes. Tiga potong, dengan saus bawang putih.",
+							"p": 38000
+						},
+						{
+							"n": "Lumpia Goreng Sayur",
+							"d": "Wortel, kol, dan bihun. Cocok untuk yang tidak makan daging.",
+							"p": 34000,
+							"v": true
+						},
+						{
+							"n": "Siomay Udang",
+							"d": "Dikukus per pesanan, ditemani sambal jeruk.",
+							"p": 42000
+						},
+						{
+							"n": "Tahu Walik Udang",
+							"d": "Tahu dibalik, diisi udang cincang, digoreng garing.",
+							"p": 36000,
+							"s": 1
+						},
+						{
+							"n": "Sop Asparagus Kepiting",
+							"d": "Kuah kental dengan daging kepiting dan telur.",
+							"p": 58000
+						}
+					]
+				},
+				{
+					"k": "nasi",
+					"label": "Nasi & Mi",
+					"items": [
+						{
+							"n": "Nasi Goreng Kampung Laguna",
+							"d": "Terasi bakar, kecap manis, telur mata sapi, acar.",
+							"p": 48000,
+							"s": 1
+						},
+						{
+							"n": "Nasi Goreng Seafood",
+							"d": "Udang, cumi, dan irisan cabai hijau.",
+							"p": 58000,
+							"s": 1
+						},
+						{
+							"n": "Mi Goreng Jawa",
+							"d": "Mi kuning, bakso, sawi, dan bawang goreng.",
+							"p": 44000,
+							"s": 1
+						},
+						{
+							"n": "Kwetiau Siram Sapi",
+							"d": "Kwetiau goreng garing dengan kuah daging yang kental.",
+							"p": 56000
+						},
+						{
+							"n": "Cap Cay Jamur Brokoli",
+							"d": "Brokoli, jamur shiitake, dan rebung, ditumis cepat.",
+							"p": 52000,
+							"v": true
+						},
+						{
+							"n": "Nasi Hainan Ayam",
+							"d": "Ayam rebus, nasi gurih kaldu, sambal jahe.",
+							"p": 46000
+						}
+					]
+				},
+				{
+					"k": "laut",
+					"label": "Hidangan Laut",
+					"items": [
+						{
+							"n": "Kepiting Saus Lada Hitam",
+							"d": "Satu ekor sekitar 600 gram, dipecah di dapur supaya mudah dimakan.",
+							"p": 165000,
+							"s": 2
+						},
+						{
+							"n": "Kepiting Saus Padang",
+							"d": "Saus pedas manis kental, enak dengan nasi putih.",
+							"p": 165000,
+							"s": 3
+						},
+						{
+							"n": "Udang Goreng Mentega",
+							"d": "Udang besar, mentega, bawang putih, daun kari.",
+							"p": 85000
+						},
+						{
+							"n": "Ikan Kakap Bakar Kecap",
+							"d": "Dibakar di atas arang, olesan kecap dan bawang.",
+							"p": 98000,
+							"s": 1
+						},
+						{
+							"n": "Cumi Goreng Tepung",
+							"d": "Tepung tipis, tidak alot, sambal terasi di samping.",
+							"p": 72000
+						},
+						{
+							"n": "Kerang Dara Rebus Sambal",
+							"d": "Direbus sebentar, disiram sambal bawang pedas.",
+							"p": 54000,
+							"s": 3
+						}
+					]
+				},
+				{
+					"k": "minuman",
+					"label": "Minuman",
+					"items": [
+						{
+							"n": "Es Kelapa Muda",
+							"d": "Air dan daging kelapa muda, es batu bulat.",
+							"p": 22000,
+							"v": true
+						},
+						{
+							"n": "Teh Jahe Hangat",
+							"d": "Jahe digeprek, gula batu.",
+							"p": 18000,
+							"v": true
+						},
+						{
+							"n": "Es Jeruk Peras",
+							"d": "Jeruk peras tanpa sirop.",
+							"p": 18000,
+							"v": true
+						},
+						{
+							"n": "Es Teler Laguna",
+							"d": "Alpukat, nangka, kelapa muda, susu.",
+							"p": 28000,
+							"v": true
+						},
+						{
+							"n": "Kopi Susu Gula Aren",
+							"d": "Kopi robusta Temanggung, gula aren.",
+							"p": 24000,
+							"v": true
+						}
+					]
+				},
+				{
+					"k": "penutup",
+					"label": "Penutup",
+					"items": [
+						{
+							"n": "Pisang Goreng Keju",
+							"d": "Pisang kepok, keju parut, susu kental.",
+							"p": 26000,
+							"v": true
+						},
+						{
+							"n": "Kue Moho Kukus",
+							"d": "Mekar, lembut, manis secukupnya.",
+							"p": 22000,
+							"v": true
+						},
+						{
+							"n": "Es Podeng",
+							"d": "Es krim jadul rasa kelapa dan cokelat.",
+							"p": 24000,
+							"v": true
+						},
+						{
+							"n": "Bubur Kacang Hijau",
+							"d": "Santan gurih, ketan hitam.",
+							"p": 24000,
+							"v": true
+						}
+					]
+				}
+			]
+		},
+		"paket": {
+			"title": "Makan bareng lebih hemat",
+			"note": "Paket dipesan sehari sebelumnya untuk kepiting dan rombongan di atas 8 orang.",
+			"book": "Pesan meja",
+			"items": [
+				{
+					"n": "Paket Keluarga",
+					"who": "4 sampai 5 orang",
+					"lines": [
+						"Kepiting lada hitam, satu ekor",
+						"Udang goreng mentega",
+						"Cap cay jamur brokoli",
+						"Nasi putih lima porsi",
+						"Es teler empat gelas"
+					],
+					"p": 429000
+				},
+				{
+					"n": "Paket Berdua",
+					"who": "2 orang",
+					"lines": [
+						"Nasi goreng kampung",
+						"Lumpia rebung",
+						"Cumi goreng tepung",
+						"Es kelapa muda dua gelas"
+					],
+					"p": 189000
+				},
+				{
+					"n": "Paket Arisan",
+					"who": "10 orang",
+					"lines": [
+						"Kepiting saus padang, dua ekor",
+						"Ikan kakap bakar, dua ekor",
+						"Nasi dan sayur tanpa batas",
+						"Es jeruk sepuasnya"
+					],
+					"p": 899000
+				}
+			]
+		},
+		"story": {
+			"title": "Dari gerobak lumpia di depan rumah",
+			"p1": "Tahun 2014 Ibu Lanny menjual lumpia dari gerobak di depan rumahnya di Tanjung Mas. Pelanggan pertamanya tukang parkir dan nelayan yang baru pulang melaut.",
+			"p2": "Sekarang dapurnya punya enam kompor wok dan dua puluh dua meja, tapi resep lumpianya tidak berubah. Kulitnya masih dibuat dan dilipat tangan setiap pagi.",
+			"quote": "Kalau tamu pulang dan lupa lihat jam, berarti kami berhasil.",
+			"by": "Ibu Lanny, pemilik",
+			"note": "Meja teras menghadap laut. Paling enak saat matahari turun.",
+			"cooksTitle": "Orang di balik wajan",
+			"cooks": [
+				{
+					"n": "Koh Hendra",
+					"i": "KH",
+					"r": "Juru wok, api besar sejak 2009"
+				},
+				{
+					"n": "Ci Marlina",
+					"i": "CM",
+					"r": "Lumpia dan siomay, tangan paling cepat melipat"
+				},
+				{
+					"n": "Mas Danu",
+					"i": "MD",
+					"r": "Bakar-bakaran dan kepiting"
+				}
+			],
+			"busyTitle": "Kapan ramai, kapan lega",
+			"busyAria": "Grafik keramaian dari jam 10 sampai 21: puncak siang sekitar jam 13 dan malam sekitar jam 19 sampai 20",
+			"busyNote": "Ramai di jam 12.30 sampai 13.30 dan 19.00 sampai 20.30. Mau tenang, datanglah sebelum 11.30 atau setelah 21.00."
+		},
+		"reviews": {
+			"title": "Kata yang sudah makan",
+			"prev": "Ulasan sebelumnya",
+			"next": "Ulasan berikutnya",
+			"items": [
+				{
+					"q": "Kepiting lada hitamnya pedasnya pas, dan pelayan membantu memecahkan capitnya. Anak saya yang biasanya rewel habis dua piring nasi.",
+					"n": "Maya P.",
+					"c": "makan malam keluarga, Sabtu"
+				},
+				{
+					"q": "Pesan meja teras jam lima sore, dapat sunset. Es kelapanya benar-benar kelapa muda, bukan sirop.",
+					"n": "Bayu S.",
+					"c": "kencan, Jumat"
+				},
+				{
+					"q": "Kami arisan 12 orang, mejanya disambung rapi dan makanan keluar hampir bersamaan. Jarang ada tempat yang sanggup begitu.",
+					"n": "Bu Ratna",
+					"c": "arisan RT, Minggu siang"
+				},
+				{
+					"q": "Lumpianya mengingatkan saya pada jajanan zaman SD. Kulitnya tipis, rebungnya tidak bau.",
+					"n": "Pak Agus",
+					"c": "makan siang kantor, Rabu"
+				}
+			]
+		},
+		"faq": {
+			"title": "Yang sering ditanyakan",
+			"sub": "Belum ketemu jawabannya? Telepon kami di jam buka.",
+			"items": [
+				{
+					"q": "Apakah semua menu halal?",
+					"a": "Ya. Dapur kami tidak memakai babi atau minuman beralkohol sama sekali."
+				},
+				{
+					"q": "Perlu reservasi?",
+					"a": "Untuk akhir pekan dan rombongan lebih dari 6 orang, sebaiknya ya. Hari biasa biasanya bisa langsung datang. Meja ditahan 15 menit dari jam reservasi."
+				},
+				{
+					"q": "Ada parkir?",
+					"a": "Ada, muat sekitar 20 mobil dan 40 motor di halaman samping. Akhir pekan petugas parkir membantu mengatur."
+				},
+				{
+					"q": "Bisa bawa kue ulang tahun?",
+					"a": "Boleh. Beri tahu saat reservasi, kami siapkan piring dan lilin. Tidak ada biaya potong kue."
+				},
+				{
+					"q": "Ada kursi bayi dan menu anak?",
+					"a": "Ada tiga kursi bayi. Nasi goreng tanpa pedas dan lumpia sayur biasanya jadi pilihan anak-anak."
+				},
+				{
+					"q": "Bayar pakai apa saja?",
+					"a": "Tunai, QRIS, kartu debit dan kredit. Patungan dipisah per orang kalau diminta."
+				}
+			]
+		},
+		"visit": {
+			"title": "Datang ke Tanjung Mas",
+			"mapLabel": "Peta sederhana: Dapur Laguna berada di sudut Jalan Kampung Laut, dekat dermaga",
+			"sea": "Laut Jawa",
+			"road": "Jl. Kampung Laut",
+			"mapPort": "Dermaga nelayan",
+			"address": "Jl. Kampung Laut No. 12, Tanjung Mas, Semarang Utara",
+			"phone": "0812-5550-1234",
+			"parking": "Parkir di halaman samping, 20 mobil dan 40 motor.",
+			"hours": [
+				{
+					"d": "Senin sampai Kamis",
+					"t": "10.00 sampai 22.00"
+				},
+				{
+					"d": "Jumat sampai Minggu",
+					"t": "10.00 sampai 23.00"
+				},
+				{
+					"d": "Hari libur nasional",
+					"t": "10.00 sampai 23.00"
+				}
+			],
+			"formTitle": "Reservasi meja",
+			"date": "Tanggal",
+			"time": "Jam",
+			"guests": "Jumlah tamu",
+			"note": "Catatan, misalnya kursi bayi atau kue ulang tahun",
+			"submit": "Kirim reservasi",
+			"sent": "Reservasi {name} sudah kami catat.",
+			"doneTitle": "Terima kasih, {name}.",
+			"guestsN": "{n} tamu",
+			"doneNote": "Kami kirim konfirmasi lewat telepon sebelum jam reservasi. Meja ditahan 15 menit.",
+			"again": "Buat reservasi lain",
+			"wa": "Tanya lewat WhatsApp",
+			"waTitle": "WhatsApp Dapur Laguna",
+			"waText": "Kirim pesan ke nomor ini pada jam buka. Pesan di luar jam buka kami balas keesokan paginya."
+		},
+		"footer": {
+			"tag": "Masakan pesisir peranakan, sejak 2014.",
+			"visit": "Alamat",
+			"contact": "Kontak",
+			"social": "Instagram @dapurlaguna",
+			"hours": "Jam buka",
+			"hoursText": "Setiap hari 10.00 sampai 22.00",
+			"rights": "Dapur Laguna, Tanjung Mas, Semarang.",
+			"staff": "Masuk staf",
+			"credit": "Template oleh SumberDev"
+		}
+	},
+	"error": {
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Alamat yang Anda tuju tidak ada, atau halamannya sudah dipindah.",
+		"home": "Ke website"
+	}
+}

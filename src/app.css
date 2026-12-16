@@ -1,0 +1,222 @@
+/*
+ * Token desain Dapur Laguna. SATU-SATUNYA tempat mengganti warna & font.
+ * Primer koral (hue 25), aksen teal (hue 175). Tidak ada biru/ungu.
+ */
+@import 'tailwindcss';
+@import '@fontsource-variable/urbanist';
+@import '@fontsource-variable/lexend';
+
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Lexend Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Urbanist Variable', ui-sans-serif, system-ui, sans-serif;
+
+	--color-primary-50: oklch(0.975 0.015 25);
+	--color-primary-100: oklch(0.95 0.035 25);
+	--color-primary-200: oklch(0.905 0.075 25);
+	--color-primary-300: oklch(0.84 0.125 25);
+	--color-primary-400: oklch(0.76 0.16 25);
+	--color-primary-500: oklch(0.68 0.17 25);
+	--color-primary-600: oklch(0.6 0.185 26);
+	--color-primary-700: oklch(0.52 0.17 26);
+	--color-primary-800: oklch(0.44 0.14 26);
+	--color-primary-900: oklch(0.37 0.11 26);
+	--color-primary-950: oklch(0.27 0.08 26);
+
+	--color-accent-50: oklch(0.975 0.02 175);
+	--color-accent-100: oklch(0.95 0.04 175);
+	--color-accent-200: oklch(0.905 0.07 175);
+	--color-accent-300: oklch(0.85 0.1 175);
+	--color-accent-400: oklch(0.78 0.115 175);
+	--color-accent-500: oklch(0.7 0.12 175);
+	--color-accent-600: oklch(0.6 0.11 176);
+	--color-accent-700: oklch(0.51 0.095 177);
+	--color-accent-800: oklch(0.43 0.08 178);
+	--color-accent-900: oklch(0.36 0.065 178);
+	--color-accent-950: oklch(0.26 0.05 178);
+
+	--color-sun-300: oklch(0.9 0.13 88);
+	--color-sun-400: oklch(0.85 0.15 85);
+	--color-sun-500: oklch(0.8 0.16 78);
+
+	--radius-card: 1rem;
+	--shadow-card: 0 1px 0 rgb(0 0 0 / 0.03), 0 10px 28px -14px rgb(120 50 30 / 0.22);
+	--shadow-coral: 0 8px 20px -6px color-mix(in oklab, var(--color-primary-600) 55%, transparent);
+	--shadow-teal: 0 8px 20px -6px color-mix(in oklab, var(--color-accent-600) 55%, transparent);
+}
+
+:root {
+	--page: oklch(0.985 0.012 85);
+	--surface: oklch(0.999 0.004 85);
+	--surface-2: oklch(0.962 0.018 80);
+	--line: oklch(0.89 0.022 70);
+	--fg: oklch(0.24 0.03 30);
+	--muted: oklch(0.49 0.03 40);
+	--primary: oklch(0.52 0.175 26);
+	--primary-fg: oklch(1 0 0);
+	--primary-soft: var(--color-primary-100);
+	--primary-soft-fg: var(--color-primary-800);
+	--accent: var(--color-accent-500);
+	--accent-fg: oklch(0.22 0.045 178);
+	--accent-ink: var(--color-accent-800);
+	--ring: var(--color-primary-500);
+	--sun: var(--color-sun-400);
+	--glow: var(--color-sun-400);
+	--sky-1: oklch(0.93 0.07 80);
+	--sky-2: oklch(0.975 0.03 70);
+	--sea: oklch(0.86 0.07 185);
+	--brand-side: oklch(0.5 0.17 27);
+	--brand-side-fg: oklch(1 0 0);
+	--chart-1: var(--color-primary-500);
+	--chart-2: var(--color-accent-500);
+	--chart-3: var(--color-sun-400);
+	--chart-4: oklch(0.72 0.03 60);
+	--chart-5: var(--color-primary-300);
+	--stage-img: brightness(1) saturate(1);
+}
+
+.dark {
+	--page: oklch(0.185 0.025 195);
+	--surface: oklch(0.225 0.028 195);
+	--surface-2: oklch(0.27 0.03 195);
+	--line: oklch(0.35 0.03 195);
+	--fg: oklch(0.96 0.012 85);
+	--muted: oklch(0.76 0.025 190);
+	--primary: oklch(0.74 0.15 27);
+	--primary-fg: oklch(0.2 0.05 27);
+	--primary-soft: oklch(0.33 0.07 27);
+	--primary-soft-fg: var(--color-primary-200);
+	--accent: var(--color-accent-400);
+	--accent-fg: oklch(0.2 0.045 178);
+	--accent-ink: var(--color-accent-300);
+	--ring: var(--color-primary-400);
+	--sun: var(--color-sun-300);
+	--glow: oklch(0.7 0.15 38);
+	--sky-1: oklch(0.26 0.04 200);
+	--sky-2: oklch(0.2 0.03 195);
+	--sea: oklch(0.3 0.05 190);
+	--brand-side: oklch(0.3 0.085 26);
+	--brand-side-fg: oklch(0.97 0.01 60);
+	--chart-1: var(--color-primary-400);
+	--chart-2: var(--color-accent-400);
+	--chart-3: var(--color-sun-300);
+	--chart-4: oklch(0.62 0.03 190);
+	--chart-5: var(--color-primary-700);
+	--stage-img: brightness(0.78) saturate(0.92);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-accent-ink: var(--accent-ink);
+	--color-ring: var(--ring);
+	--color-sun: var(--sun);
+	--color-brand-side: var(--brand-side);
+	--color-brand-side-fg: var(--brand-side-fg);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3,
+	h4 {
+		font-family: var(--font-display);
+		letter-spacing: -0.015em;
+	}
+	:focus-visible {
+		outline: 2px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-200);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+	html:has(dialog[open]) {
+		overflow: hidden;
+	}
+}
+
+@layer components {
+	/* Foto: ikut gelap halus di mode gelap. */
+	.photo {
+		filter: var(--stage-img);
+		transition: filter 0.4s;
+		object-fit: cover;
+	}
+	/* Bentuk lengkung seperti jendela / matahari terbit. */
+	.arch {
+		border-radius: 999px 999px 1rem 1rem;
+	}
+	.btn-coral {
+		box-shadow: var(--shadow-coral);
+	}
+	.btn-teal {
+		box-shadow: var(--shadow-teal);
+	}
+	/* Garis titik-titik penghubung nama menu dan harga. */
+	.leader {
+		flex: 1;
+		min-width: 1rem;
+		border-bottom: 2px dotted color-mix(in oklab, var(--muted) 55%, transparent);
+		transform: translateY(-0.28em);
+	}
+	.num {
+		font-variant-numeric: tabular-nums;
+	}
+}
+
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@keyframes rise {
+	from {
+		transform: translateY(14px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+.rise {
+	animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
